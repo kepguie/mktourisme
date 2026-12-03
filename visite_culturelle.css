@@ -1,0 +1,134 @@
+header{
+    background-color: rgb(101, 101, 212);
+    color: white;
+    padding: 10%;
+    text-align: center;
+    font-size: bold;
+    letter-spacing: 2px;
+    background-image:url(centre-cameroon-march-26-2023-600w-2311293949.jpg);
+}
+header{
+    font-size: large;
+}
+nav{
+background-color: rgb(117, 95, 87);
+padding: 1rem;
+font-weight: bold;
+transition: color 0.3s;
+}
+nav a{
+    color: white;
+    text-decoration: dotted;
+    font-size: 1rem;
+}
+nav a:hover{
+    color: orange;
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(25, 88, 104);
+    line-height: 1.6;  
+}
+.draken{
+ max-width: 1200px;
+ padding: 0 1rem;
+ margin: 2rem auto;   
+}
+section{
+    background-color: white;
+    padding: 2rem;
+    font-size: 1.8rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgb(118, 123, 134);
+}
+h2{
+    background-color: aqua;
+   font-size: 1.8rem;
+   padding-left: 1rem;
+   border-left: 1rem solid;
+   margin-bottom: 1.5rem;
+}
+.grid{
+    margin-bottom: 2rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+.region-title{
+     grid-column: 1 /-1;
+     margin-bottom: 1rem;
+    background-color: rgb(164, 167, 29);
+    text-align: center;
+    padding: 0.8rem;
+    font-size: 1rem;
+    color: white;
+}
+.photo{
+    overflow: hidden;
+    transition: transform 0.3ms,box-shadow 0.3ms;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgb(102, 84, 84);
+}
+
+.photo:hover{
+    color: rgb(216, 128, 13);
+    transform: translateY(-10px);
+}
+.photo img{
+
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 3px solid;
+}
+.photo-d{
+    padding: 1.2rem;
+}
+ .photo p{
+    font-size: 0.9rem;
+    color: rgb(187, 14, 14);
+ }
+ .photo h3{
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+    color: white;
+ }
+ footer{
+    background-color: yellowgreen;
+    color: white;
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 3rem;
+ }
+ .social a{
+    margin: 0 0.8rem;
+    color: white;
+     transition: color 0.3ms;
+     font-size: 1.2rem;
+ }
+ .social a:hover{
+    color: skyblue;
+ }
+ nav ul{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+ }
+ nav li{
+    margin: 0.5rem 0;
+ }
+.photo1 img{
+    width: 250px;
+    height: 150px;
+}
+.photo1 img:hover{
+   transform: translateY(-15px);
+}
+ul li{
+   
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+}

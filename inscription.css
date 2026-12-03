@@ -1,0 +1,48 @@
+button {
+    background-color: rgb(3, 250, 15);
+    border-radius: 10px;
+    border: solid 0px;
+}
+button:hover {
+    background-color: rgb(232, 248, 5);
+}
+h1 {
+    color: rgb(109, 109, 236);
+}
+input {
+    border-radius: 5px;
+    border: solid 0px;
+    background-color: #0000ff00;
+    box-shadow: inset;
+    color: blue;
+    box-shadow: 3px 3px 5px gray;
+}
+select:hover {
+    background-color: rgb(175, 175, 219);
+}
+a {
+    text-decoration: none;
+}
+.q {
+    font-size: 30px;
+}
+.q1 {
+    background-color: rgba(255, 255, 255, 0);
+    border: 1px solid rgba(9, 0, 128, 0.37);
+    padding: 2%;
+    width: 100px;
+    text-decoration: none;
+    border-radius: 1% 50% 1% 50%;
+}
+.q1:hover {
+    background-color: rgba(0, 0, 255, 0.692);
+}
+body {
+    background-repeat: no-repeat;
+    background-image: url(b41165f4eeb68cd6cdbb88a1048f82a7.jpeg);
+    background-size: cover;
+    margin: 0%;
+    padding: 0%;
+    display: flex;
+    justify-content: center;
+}

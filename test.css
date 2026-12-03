@@ -1,0 +1,26 @@
+.q {
+    text-align: center;
+}
+#slider {
+    position: relative;
+    margin: auto;
+    width: 725px;
+}
+#precedent, #suivant {
+    font-size: 50px;
+    position: absolute;
+    top: 150px;
+    color: black;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+#precedent {
+    left: 0;
+}
+#suivant {
+    right: 0;
+}
+#slider:hover #precedent, #slider:hover #suivant {
+    opacity: 1;
+}

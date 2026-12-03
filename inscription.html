@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="inscription.css">
+</head>
+<body>
+    <form action="acc.html" method="get">
+        <center>
+            <h1>
+            <u>
+                INSCRIPTION
+            </u>
+            </h1>
+        </center>
+        <section>
+
+                <center>                  
+        <small>            
+            <p>                
+                    <label for="nom"><u>Nom:</u></label>
+            </p>
+            <input type="text" name="nom" id="nom" 
+                size="20" required placeholder="name"/>
+            <p>
+                <label for="prenom"><u>Prenom:</u></label>
+            </P>
+            <input type="text" name="prenom" size="20" id="prenom" maxlength="15" required placeholder="surname"/>
+            <p>
+                <label for="date">Date de naissance</label>
+            </p>
+            <input type="date" size="29" id="date" placeholder="jj/mm/aaaa" required/>
+            <p>
+                <label for="adresse"> <u>Adresse Postale:</u></label>
+            </p>
+            <input type="text" name="adresse" id="adresse" size="20" required placeholder="your location address"/>
+    
+            <p>
+                <label for="email"><u>Adresse electronique:</u></label>
+            </p>
+            <input type="email" id="email" size="20" required placeholder="xxxxxxxx@gmail.com"/>
+            <p>
+                <label for="contacte"><u>Numero de telephone</u></label>
+            </p>
+            <input type="number" id="contacte" size="20" required placeholder="0653399849"/>
+            <p>
+                <label for="idcarte"><u>Numero de  carte d'identite national:</u></label>
+            </p>
+            <input type="number" id="idcarte" name="cni" size="20" required placeholder="567858341397518"/>
+            <p>
+                <label for="profession"><u>Profession:</u></label>
+            </p>
+            <input type="text" id="profession" size="20" required placeholder="what is your job "/>
+            <p>
+               <label for="nation"><u>Nationnalite</u></label>
+            </p>
+            <input type="text" id="nation" placeholder=" Your nationaty" required size="20"/>
+            <p><u>Langue courante</u></p>
+            <p onclick="coucou()">
+                <select>
+                    <option>Francais</option>
+                    <option>Anglais</option>
+                    <option>Italien</option>
+                    <option>Japonais</option>
+                    <option>Portugais</option>
+                    <option>Russe</option>
+                    <option>Espagnol</option>
+                    <option>Allemand</option>
+                    <option>Mandarin</option>
+                    <option>Coreen</option>
+                </select>
+            </p>
+            <p>
+                <label for="sex">Sexe:</label>
+                <input type="radio" name="i" id="sex" required/>M   
+                <input type="radio" id="sex" name="i" required/>F    
+                <input type="radio" id="sex" name="i" required/>Non preciser
+            </p>
+            <p><a href="mailto:kepguiev@gmail.com">Pour plus d'information, veillez contacter notre service 
+                client par adresse electronique<div class="q1">contacter nous</div><div class="q">&#129309;</div></a></p>
+        </small>
+        <p>
+            <button><input type="submit" value="m'enregistrer"/></button>
+        </p>
+        </center>            
+        </section>
+    </form>
+    <script>
+        var message = "Selon votre language, MKtourisme mets a votre disposition un traducteur qui vous servira de guide tout au long de votre sejour";
+        function coucou() {
+            alert(message);
+        }
+    </script>
+</body>
+</html>
